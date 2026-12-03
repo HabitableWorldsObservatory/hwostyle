@@ -555,3 +555,22 @@ def test_tol_light_stays_available_by_name():
     from hwostyle.palettes import Palette
 
     assert Palette("paper", "tol-light")["light_blue"]
+
+
+def test_every_style_resolves_a_sans_serif_font_without_fallback():
+    """Each mode's sans-serif list holds a face matplotlib can find.
+
+    ``findfont`` with ``fallback_to_default=False`` raises where the default
+    path would only log a findfont warning per text draw, as it did on a docs
+    builder with none of Inter, Helvetica or Arial installed.
+    """
+    from matplotlib import font_manager
+
+    for mode in ("dark", "light", "paper"):
+        with plt.style.context("default"):
+            hwostyle.use(mode)
+            path = font_manager.findfont(
+                font_manager.FontProperties(family=["sans-serif"]),
+                fallback_to_default=False,
+            )
+            assert path

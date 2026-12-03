@@ -8,7 +8,9 @@ import tol_colors as tc
 
 SHARED_RC = {
     "font.family": "sans-serif",
-    "font.sans-serif": ["Inter", "Helvetica", "Arial"],
+    # DejaVu Sans ships with matplotlib, so a machine without the preferred
+    # faces (a Linux docs builder) falls back silently instead of warning.
+    "font.sans-serif": ["Inter", "Helvetica", "Arial", "DejaVu Sans"],
     "font.size": 12,
     "axes.titlesize": 14,
     "axes.labelsize": 13,
