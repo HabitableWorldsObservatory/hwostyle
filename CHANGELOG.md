@@ -1,5 +1,21 @@
 # Changelog
 
+## [2.0.0](https://github.com/HabitableWorldsObservatory/hwostyle/compare/v1.7.0...v2.0.0) (2026-12-03)
+
+
+### ⚠ BREAKING CHANGES
+
+* remove deprecated palette, role and colormap aliases
+
+### Bug Fixes
+
+* **hwostyle:** fall back to DejaVu Sans when no preferred sans-serif face is installed ([7df23b3](https://github.com/HabitableWorldsObservatory/hwostyle/commit/7df23b370dccdf0577694965c25d44a6b39597a6))
+
+
+### Code Refactoring
+
+* remove deprecated palette, role and colormap aliases ([b0fcb2d](https://github.com/HabitableWorldsObservatory/hwostyle/commit/b0fcb2dfb0b58897df382c169ef4027aa9fdaa71))
+
 ## [1.7.0](https://github.com/HabitableWorldsObservatory/hwostyle/compare/v1.6.0...v1.7.0) (2026-10-20)
 
 
