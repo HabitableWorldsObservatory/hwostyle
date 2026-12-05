@@ -1,6 +1,6 @@
 repos:
   - repo: https://github.com/CoreySpohn/hwoutils
-    rev: 7ea5d77
+    rev: 521309fb1fefb64c751d199ef65db6548e075011
     hooks:
       - id: no-internal-refs
   - repo: https://github.com/pre-commit/pre-commit-hooks
@@ -21,7 +21,7 @@ repos:
     hooks:
       - id: codespell
   - repo: https://github.com/compilerla/conventional-pre-commit
-    rev: v4.4.0
+    rev: v4.5.0
     hooks:
       - id: conventional-pre-commit
         stages: [commit-msg]
